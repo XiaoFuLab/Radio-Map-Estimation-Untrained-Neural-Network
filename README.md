@@ -36,3 +36,16 @@ If you use this work, please cite the paper using the following BibTeX entry:
 - Open the `demo_UNN.ipynb` notebook to run the experiments.
 
 ---
+
+## Results
+### Ablation study on decoder architecture. 
+![table1](table1.png)
+
+### Trying two different untrained neural network.
+![table2](table2.png)
+
+### Changing the architecture parameters.
+![table3](table3.png)
+
+### Hyperparameter robustness.
+![table4](table4.png)
