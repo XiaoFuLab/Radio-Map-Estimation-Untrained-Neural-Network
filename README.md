@@ -38,6 +38,7 @@ If you use this work, please cite the paper using the following BibTeX entry:
 ---
 
 ## Results
+ **Please check the paper for detail notations and algorithm.**
 ### Ablation study on decoder architecture. 
 ![table1](table1.png)
 
@@ -47,5 +48,5 @@ If you use this work, please cite the paper using the following BibTeX entry:
 ### Changing the architecture parameters.
 ![table3](table3.png)
 
-### Hyperparameter robustness.
+### Hyperparameter robustness (lambda are regularization parameters, alpha and beta are learning rates and init means how the parameter of UNN are initialized.).
 ![table4](table4.png)
